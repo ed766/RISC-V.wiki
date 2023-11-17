@@ -9,7 +9,7 @@ Changelog
 -Created half and full adder modules to use for the reduction steps of the Dadda Multiplier.
 <p>-Created additional tests for Adder, Subtractor to do a sequence of randomized tests and check with golden model. This then calculates the total number of tests correct out of the total done, meaning that the user does not have to check each test manually<br>
 <p> ## 11/16/23 <br>
--Implemented working CLA and Subtraction module. Took a good amount of checking, many changes made including those to assign statements, movement of instantiations for CLA, Subtraction from ALU_TB to ALU.sv in order to improve TB readibility 
+-Implemented working CLA and Subtraction module. Took a good amount of checking, many changes made including those to assign statements, movement of instantiations for CLA, Subtraction from ALU_TB to ALU.sv in order to improve TB readibility. 
 <p> ## 11/15/23 <br>
--Initial Module, contains a tested ALU and control setup that allows for the correct basic arthimetic operation(addition,subtraction,multiplication,division,set less than) based on the inputted opcode, funct 3, funct 7
+-Initial Module, contains a tested ALU and control setup that allows for the correct basic arthimetic operation(addition,subtraction,multiplication,division,set less than) based on the inputted opcode, funct 3, funct 7.
 -Untested module for Carry Look Ahead Adder(CLA) and Subtraction module
