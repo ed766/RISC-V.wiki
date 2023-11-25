@@ -1,7 +1,10 @@
 Welcome to the RISC-V wiki!
 
 Changelog
-
+## 11/24/23
+<p>-Made significant headway for Dadda Multiplier, did not occur to me that I substantially reduce complexity for the non start/end cases by using a single generate block with current and next arrays. This alone reduced the number of lines by 75%.<br>
+<p>-I also wrote an absolute module in order to check which indexes would need to be evaluated. I also made changes to multiple of my other modules, as I made some very silly errors, I think my focus on the Dadda Multiplier made some of its requisite modules less of a priority and coming back I was able to discover some obvious changes were needed. <br>
+<p>-Apologies for the gap in updates but hasn't been too much significant to report until today.<br>
 ## 11/17/23
 <p>-Created module that is able to do a Dadda tree, required a signifcant amount of effort. <br>
 -Working on documentation on how I did this in great detail once done since I could find little good information about Dadda Multiplier's implementation in System Verilog, only others on Github were done statically
