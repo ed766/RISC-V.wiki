@@ -2,9 +2,9 @@ Welcome to the RISC-V wiki!
 
 Changelog
 ## 12/9/23
-<p> Apologies for long break since last post but significant progress had been made. The ALU has now been fully complete. I switched from using a Dadda multiplier and instead am now using a more simple Array style multiplier as well as a long division based divider. These are both slower and less efficent methods but the time sink was immenese and I felt it might be more useful to move onto other tasks. I have verified all components and the ALU functionality is now fully in place. <br>
-<p> To simulate Quartus was used as part of the problems faced prior was the schools Modelsim not being upto snuff and requiring significant time and effort on my part, so I ended up installing Quartus on my local machine which proved much easier. <br>
-<p> Now that the ALU is largely complete I wil move onto working on the register file. <br>
+<p>- Apologies for long break since last post but significant progress had been made. The ALU has now been fully complete. I switched from using a Dadda multiplier and instead am now using a more simple Array style multiplier as well as a long division based divider. These are both slower and less efficent methods but the time sink was immenese and I felt it might be more useful to move onto other tasks. I have verified all components and the ALU functionality is now fully in place. <br>
+<p>- To simulate Quartus was used as part of the problems faced prior was the schools Modelsim not being upto snuff and requiring significant time and effort on my part, so I ended up installing Quartus on my local machine which proved much easier. <br>
+<p>- Now that the ALU is largely complete I wil move onto working on the register file. <br>
 
 ## 11/24/23
 <p>-Made significant headway for Dadda Multiplier, did not occur to me that I substantially reduce complexity for the non start/end cases by using a single generate block with current and next arrays. This alone reduced the number of lines by 75%.<br>
