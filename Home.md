@@ -1,7 +1,7 @@
 Welcome to the RISC-V wiki!
 
 Changelog
-##12/18/23
+## 12/18/23
 <p>- Number of changes have been made in order to more accurately replicate instructions in a RISC-V CPU, mostly noticeably there is a new top level model, CPU_Core, which incorporates the ALU, ALU_Control, and register_file. This way there are two register addresses with a given value, which if write enable is high, are then set to A and B. As previously I was just setting A and B directly, I still have to have them read and packed as 32 bit instructions as that is more accurate. CPU_CORE_TB was able to pass 100% of the tests scenarios in it. <br>
 <p>- I also took the time to make a module for all the parameters for Funct3,Funct7, and the opcodes. As it saves time having to look them up and makes the code more readable. <br>
 ## 12/9/23
